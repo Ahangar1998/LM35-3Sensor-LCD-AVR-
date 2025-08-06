@@ -1,0 +1,13 @@
+*.obj
+*.dep
+*.hex
+*.lst
+*.map
+*.bak
+*.log
+*.tmp
+*.elf
+*.bin
+*.o
+Debug/
+Release/
